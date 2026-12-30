@@ -325,21 +325,22 @@ const schema = {
 					loading="lazy"
 					decoding="async"
 				/>
+				<figcaption>Imagen ilustrativa</figcaption>
 			</figure>
 			<div class="human-copy">
 				<span class="pill">Quién está detrás</span>
 				<h2 id="human-title">Experiencia de campo, atención de frente.</h2>
 				<p>
-					Soy Carlos Martínez y estoy al frente de Enfoque Pest Control. La experiencia atendiendo
+					Soy Alan Rodríguez y estoy al frente de Enfoque Pest Control. La experiencia atendiendo
 					hogares, negocios e instalaciones industriales me enseñó que un tratamiento efectivo
 					empieza por entender bien el problema y las condiciones del espacio.
 				</p>
-				<blockquote>
-					“Antes de recomendar un tratamiento, buscamos identificar el origen, el nivel de actividad
-					y las condiciones del espacio.”
-				</blockquote>
+				<p class="human-principle">
+					Antes de recomendar un tratamiento, buscamos identificar el origen, el nivel de actividad
+					y las condiciones del espacio.
+				</p>
 				<div class="human-signature">
-					<strong>Carlos Martínez</strong>
+					<strong>Alan Rodríguez</strong>
 					<span>Fundador de Enfoque Pest Control</span>
 				</div>
 			</div>
@@ -1522,7 +1523,13 @@ const schema = {
 		line-height: 1.78;
 	}
 
-	.human-copy blockquote {
+	.human-portrait figcaption {
+		padding: 10px 16px;
+		color: #244735;
+		font-size: 0.75rem;
+	}
+
+	.human-copy .human-principle {
 		margin: 30px 0 0;
 		padding: 24px 0 0 24px;
 		border-top: 1px solid rgba(22, 51, 38, 0.13);
@@ -2272,7 +2279,7 @@ const schema = {
 			aspect-ratio: 1;
 		}
 
-		.human-copy blockquote {
+		.human-copy .human-principle {
 			padding-left: 18px;
 		}
 
