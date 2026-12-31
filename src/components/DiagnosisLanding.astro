@@ -2,6 +2,7 @@
 import logo from '../assets/enfoque-logo.png';
 import heroInspection from '../assets/hero-field-inspection.webp';
 import homeInspection from '../assets/visual-storytelling/home-inspection.webp';
+import technicianKitchen from '../assets/visual-storytelling/technician-kitchen.webp';
 import businessInspection from '../assets/visual-storytelling/business-inspection.webp';
 import industrialInspection from '../assets/visual-storytelling/industrial-inspection.webp';
 import ExternalArrowIcon from './icons/ExternalArrowIcon.astro';
@@ -318,14 +319,13 @@ const schema = {
 		<div class="human-shell">
 			<figure class="human-portrait">
 				<img
-					src={homeInspection.src}
-					alt="Técnico de control de plagas realizando una inspección"
-					width={homeInspection.width}
-					height={homeInspection.height}
+					src={technicianKitchen.src}
+					alt="Técnico con uniforme de Enfoque Pest Control aplica un tratamiento junto a la estufa de una cocina"
+					width={technicianKitchen.width}
+					height={technicianKitchen.height}
 					loading="lazy"
 					decoding="async"
 				/>
-				<figcaption>Imagen ilustrativa</figcaption>
 			</figure>
 			<div class="human-copy">
 				<span class="pill">Quién está detrás</span>
@@ -1502,7 +1502,7 @@ const schema = {
 		height: auto;
 		aspect-ratio: 0.88;
 		object-fit: cover;
-		object-position: 62% center;
+		object-position: 60% 30%;
 		filter: saturate(0.82);
 	}
 
@@ -1521,12 +1521,6 @@ const schema = {
 		color: #627168;
 		font-size: 0.86rem;
 		line-height: 1.78;
-	}
-
-	.human-portrait figcaption {
-		padding: 10px 16px;
-		color: #244735;
-		font-size: 0.75rem;
 	}
 
 	.human-copy .human-principle {
