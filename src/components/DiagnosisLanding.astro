@@ -2,6 +2,7 @@
 import logo from '../assets/enfoque-logo.png';
 import heroInspection from '../assets/hero-field-inspection.webp';
 import homeInspection from '../assets/visual-storytelling/home-inspection.webp';
+import technicianKitchen from '../assets/visual-storytelling/technician-kitchen.webp';
 import businessInspection from '../assets/visual-storytelling/business-inspection.webp';
 import industrialInspection from '../assets/visual-storytelling/industrial-inspection.webp';
 import ExternalArrowIcon from './icons/ExternalArrowIcon.astro';
@@ -318,10 +319,10 @@ const schema = {
 		<div class="human-shell">
 			<figure class="human-portrait">
 				<img
-					src={homeInspection.src}
-					alt="Técnico de control de plagas realizando una inspección"
-					width={homeInspection.width}
-					height={homeInspection.height}
+					src={technicianKitchen.src}
+					alt="Técnico con uniforme de Enfoque Pest Control aplica un tratamiento junto a la estufa de una cocina"
+					width={technicianKitchen.width}
+					height={technicianKitchen.height}
 					loading="lazy"
 					decoding="async"
 				/>
@@ -330,16 +331,16 @@ const schema = {
 				<span class="pill">Quién está detrás</span>
 				<h2 id="human-title">Experiencia de campo, atención de frente.</h2>
 				<p>
-					Soy Carlos Martínez y estoy al frente de Enfoque Pest Control. La experiencia atendiendo
+					Soy Alan Rodríguez y estoy al frente de Enfoque Pest Control. La experiencia atendiendo
 					hogares, negocios e instalaciones industriales me enseñó que un tratamiento efectivo
 					empieza por entender bien el problema y las condiciones del espacio.
 				</p>
-				<blockquote>
-					“Antes de recomendar un tratamiento, buscamos identificar el origen, el nivel de actividad
-					y las condiciones del espacio.”
-				</blockquote>
+				<p class="human-principle">
+					Antes de recomendar un tratamiento, buscamos identificar el origen, el nivel de actividad
+					y las condiciones del espacio.
+				</p>
 				<div class="human-signature">
-					<strong>Carlos Martínez</strong>
+					<strong>Alan Rodríguez</strong>
 					<span>Fundador de Enfoque Pest Control</span>
 				</div>
 			</div>
@@ -1501,7 +1502,7 @@ const schema = {
 		height: auto;
 		aspect-ratio: 0.88;
 		object-fit: cover;
-		object-position: 62% center;
+		object-position: 60% 30%;
 		filter: saturate(0.82);
 	}
 
@@ -1522,7 +1523,7 @@ const schema = {
 		line-height: 1.78;
 	}
 
-	.human-copy blockquote {
+	.human-copy .human-principle {
 		margin: 30px 0 0;
 		padding: 24px 0 0 24px;
 		border-top: 1px solid rgba(22, 51, 38, 0.13);
@@ -2272,7 +2273,7 @@ const schema = {
 			aspect-ratio: 1;
 		}
 
-		.human-copy blockquote {
+		.human-copy .human-principle {
 			padding-left: 18px;
 		}
 
